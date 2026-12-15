@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tools": { "command": "demo-tools", "args": ["--read-only"], "env": { "MODE": "preview" } },
+    "docs": { "type": "http", "url": "https://docs.example.invalid/mcp" },
+    "archive": { "command": "demo-archive" }
+  }
+}

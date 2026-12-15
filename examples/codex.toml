@@ -1,0 +1,11 @@
+# Synthetic entries only. These commands are never run.
+[mcp_servers.tools]
+command = "demo-tools"
+args = ["--read-only"]
+env = { MODE = "preview" }
+
+[mcp_servers.docs]
+url = "https://docs.example.invalid/mcp"
+
+[mcp_servers.archive]
+command = "demo-archive"

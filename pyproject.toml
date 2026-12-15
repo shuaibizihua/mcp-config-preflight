@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-config-preflight"
+version = "0.1.0"
+description = "Compare MCP configurations across Codex, VS Code and Claude Code without printing their contents"
+requires-python = ">=3.11"
+license = "MIT"
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+mcp-preflight = "mcp_config_preflight.cli:main"
+
+[project.urls]
+Repository = "https://github.com/shuaibizihua/mcp-config-preflight"
+
+[tool.setuptools.packages.find]
+where = ["src"]

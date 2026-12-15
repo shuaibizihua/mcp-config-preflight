@@ -1,0 +1,24 @@
+name: Offline comparison tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+        python: ["3.11", "3.14"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit and CLI tests
+        run: python -B -m unittest discover -s tests -v
+      - name: Equivalent Codex and Claude examples
+        run: python -B preflight.py examples/codex.toml examples/claude.json --strict

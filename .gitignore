@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.env*
+*.toml
+!pyproject.toml
+*.json
+!examples/*.json
+!examples/*.toml
+.vscode/
+*.log
+*.zip
+.DS_Store

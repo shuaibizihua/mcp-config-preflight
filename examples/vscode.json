@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "docs": { "type": "http", "url": "https://docs.example.invalid/mcp" },
+    "tools": {
+      "type": "stdio",
+      "command": "demo-tools",
+      "args": ["--read-only", "--verbose"],
+      "env": { "MODE": "${env:DEMO_MODE}" }
+    }
+  }
+}
